@@ -26,7 +26,7 @@ duration: 35min
 
 A flexible network analysis pipeline for neuronal 2D and 3D organoid multielectrode recordings
 
-Timothy Sit @ HK 2025
+Timothy Sit (Research Fellow, Sainsbury Wellcome Centre, UK) @ HK 2025
 
 ---
 layout: side-title
@@ -67,10 +67,14 @@ color: sky-light
 
 # The nervous system as a network
 
+If we understand every part of this network and how are they connected, do we understand the nervous system?
+
+
 :: content ::
 
 
-If we understand every part of this network and how are they connected, do we understand the nervous system?
+<img src="/nervous-system-diagram.png" class="mx-auto mt-0 w-[80%]" />
+
 
 
 ---
@@ -83,6 +87,9 @@ color: sky-light
 # A network of 302 neurons 
 
 C(aenorhabditis) elegans
+
+ - By applying control theory principles to the network, predicted that 12 classes of neurons are necessary to drive movement
+ - This led to the discovery of a new neuron type responsible for movement
 
 :: content ::
 
@@ -111,8 +118,22 @@ C(aenorhabditis) elegans
   </div>
 </div>
 
+<!-- Image 3 + citation -->
+  <div
+    class="absolute inset-0 flex flex-col items-center"
+    v-click="3"
+  >
+    <img
+      src="/yah-nature-figure-1.png"
+      class="mx-auto mt-10 w-[100%]"
+    />
+
+  <div class="text-sm text-center mt-4">
+    Yan & Vertes et al., 2017, <i>Nature</i>
+  </div>
 </div>
 
+</div>
 
 
 ---
@@ -122,27 +143,74 @@ color: sky-light
 
 :: title ::
 
-# The brain from a network scientists's perspective 
+# The brain from a network scientist's perspective
+
+<!-- ========================= -->
+<!-- TITLE-SIDE TEXT (absolute) -->
+<!-- ========================= -->
+<div class="relative mt-6 h-[320px]">
+
+  <!-- PHASE 1: nodes & edges -->
+  <div
+    class="absolute inset-0"
+    v-click="1"
+    v-click-hide="4"
+  >
+
+1. Nodes as neurons  
+2. Edges as connections  
+
+  </div>
+
+<!-- PHASE 2: node-level metrics -->
+<div
+  class="absolute inset-0"
+  v-click="4"
+  v-click-hide="6"
+>
+
+**Node-level metrics**
+
+- **Node degree** – how many edges are connected to this node?
+- **Betweenness centrality** – how often does a node lie on the shortest path between two nodes?
+
+</div>
+
+<!-- PHASE 3: network-level metrics -->
+<div
+  class="absolute inset-0"
+  v-click="6"
+>
+
+**Network-level metrics**
+
+- **Network density** – how strongly connected is the network overall?
+- **Number of modules** – how many tightly interconnected nodes are there?
+
+</div>
+
+</div>
+
+:: content ::
 
 
-1. Nodes as neurons
-2. Edges as connections
+<!-- Give the content column a real height and a positioning context -->
+<div class="relative w-full h-full min-h-[520px]">
 
-:: content :: 
+  <!-- PHASE 1: SVG (clicks 1–3) -->
+  <div
+    class="absolute inset-0 flex items-center justify-center"
+    v-click="1"
+    v-click-hide="4"
+  >
+    <div class="w-[80%] max-w-[900px] h-[420px] flex items-center justify-center">
+      <svg viewBox="0 0 800 400" class="w-full h-full">
+        <circle cx="200" cy="200" r="42" class="fill-white stroke-blue" stroke-width="4" />
+        <circle cx="600" cy="200" r="42" class="fill-white stroke-blue" stroke-width="4" />
 
-<div class="relative w-full h-full flex items-center justify-center mt-30">
-  <!-- Drawing area -->
-  <div class="relative w-[70%] h-[50%]">
-    <svg viewBox="0 0 800 400" class="w-full h-full">
-      <!-- Nodes (visible from the start) -->
-      <circle cx="200" cy="200" r="42" class="fill-white stroke-blue" stroke-width="4" />
-      <circle cx="600" cy="200" r="42" class="fill-white stroke-blue" stroke-width="4" />
-
-  <!-- Optional node labels -->
   <text x="200" y="215" text-anchor="middle" class="fill-blue" font-size="13">A</text>
   <text x="600" y="215" text-anchor="middle" class="fill-blue" font-size="13">B</text>
 
-  <!-- Edge: appears on click 2 -->
   <line
     x1="242" y1="200" x2="558" y2="200"
     class="stroke-blue transition-all duration-500"
@@ -152,7 +220,6 @@ color: sky-light
     v-click-hide="3"
   />
 
-  <!-- Edge: thicker version appears on click 3 -->
   <line
     x1="242" y1="200" x2="558" y2="200"
     class="stroke-blue transition-all duration-500"
@@ -161,21 +228,44 @@ color: sky-light
     v-click="3"
   />
 
-  <!-- "edge" label appears with the edge (click 2), hides when switching to weight (click 3) -->
   <g v-click="2" v-click-hide="3">
     <rect x="360" y="135" width="90" height="40" rx="10" class="fill-white/90" />
     <text x="405" y="163" text-anchor="middle" class="fill-blue" font-size="13">edge</text>
   </g>
 
-  <!-- "edge weight" label appears with thick edge (click 3) -->
   <g v-click="3">
     <rect x="320" y="255" width="170" height="44" rx="12" class="fill-white/90" />
     <text x="405" y="285" text-anchor="middle" class="fill-blue" font-size="13">edge weight</text>
   </g>
 </svg>
 </div>
+  </div>
+
+  <!-- PHASE 2: Node-level images (clicks 4–5) -->
+  <div
+    class="absolute inset-0 flex items-center justify-center"
+    v-click="4"
+    v-click-hide="6"
+  >
+    <div class="flex items-center justify-center gap-8 w-full px-6">
+      <img src="/ND.png" class="w-[48%] max-h-[480px] object-contain" />
+      <img src="/BC.png" class="w-[48%] max-h-[480px] object-contain" />
+    </div>
+  </div>
+
+  <!-- PHASE 3: Network-level images (click 6+) -->
+  <div
+    class="absolute inset-0 flex items-center justify-center"
+    v-click="6"
+  >
+    <div class="flex items-center justify-center gap-8 w-full px-6">
+      <img src="/Dens.png" class="w-[48%] max-h-[480px] object-contain" />
+      <img src="/nMod.png" class="w-[48%] max-h-[480px] object-contain" />
+    </div>
+  </div>
 
 </div>
+
 
 
 
@@ -190,9 +280,36 @@ color: sky-light
 
 :: content ::
 
- - something about MEAs 
- - something about organoids 
+<div class="relative w-full h-full min-h-[520px]">
 
+  <!-- Slide 1 -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center"
+       v-click="1" v-click-hide="2">
+    <img src="/mea-schroeter.png" class="w-[80%] max-h-[480px] object-contain" />
+    <div class="mt-3 text-sm opacity-80">
+      Schroeter et al. 2015 <i>Journal of Neuroscience</i>
+    </div>
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center"
+       v-click="2" v-click-hide="3">
+    <img src="/alico.png" class="w-[80%] max-h-[480px] object-contain" />
+    <div class="mt-3 text-sm opacity-80">
+      Giandomenico, Mierau, … Sit et al. 2019 <i>Nature Neuroscience</i>
+    </div>
+  </div>
+
+  <!-- Slide 3 -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center"
+       v-click="3">
+    <img src="/alico-paper-network.png" class="w-[80%] max-h-[480px] object-contain" />
+    <div class="mt-3 text-sm opacity-80">
+      Giandomenico, Mierau, … Sit et al. 2019 <i>Nature Neuroscience</i>
+    </div>
+  </div>
+
+</div>
 
 
 ---
@@ -365,6 +482,9 @@ color: orange
 
 :: content :: 
 
+<img src="/meanap-paper-neuronal-activity.png" class="mx-auto mt-10 w-[100%]"/>
+
+
 
 ---
 layout: side-title
@@ -375,7 +495,17 @@ color: orange
 
 # Step 3: Inferring the network
 
+- A basic approach will be to take the Pearson's correlation 
+- Here instead we applied a more robust approach called the Spike-time tiling coefficient
+(Cutts and Eglen 2014, Journal of Neuroscience)
+- We further test the calculated correlations against a null distribution to make sure the connections are not purely due to chance
+
 :: content :: 
+
+<img src="/sttc-illustration.png" class="mx-auto mt-0 w-[50%]"/>
+
+
+<img src="/meanap-raster-to-network.png" class="mx-auto mt-0 w-[100%]"/>
 
 
 ---
@@ -390,6 +520,8 @@ color: orange
 :: content :: 
 
 
+<img src="/meanap-paper-network-analysis.png" class="mx-auto mt-10 w-[100%]"/>
+
 
 ---
 layout: side-title
@@ -398,7 +530,7 @@ color: orange
 
 :: title :: 
 
-# Example application of MEA-NAP
+# Stage 5: Statistical comparisons
 
 :: content :: 
 
@@ -423,12 +555,19 @@ color: green
 
 # Calcium activity pipeline (CAT-NAP)
 
+<img src="/suite2p-logo.png" class="mx-auto mt-5 w-[10%]"/>
+
 - Compatible with suite2p
 - Allow for integration of cell type information 
 
 :: content :: 
 
-<img src="/suite2p-logo.png" class="mx-auto mt-5 w-[40%]"/>
+<img src="/neuronsfiring_560.gif" class="mx-auto mt-0 w-[60%]"/>
+
+
+<img src="/meanap-celltype-local-efficiency.png" class="mx-auto mt-0 w-[80%]"/>
+
+
 
 ---
 layout: side-title
@@ -439,13 +578,35 @@ color: green
 
 # Stimulation analysis (MEA-STIM)
 
+- Automatic detection of electrical stimulation
+- Analysis of activity and network changes pre/post stimulation
+
 :: content :: 
+
+<img src="/meastim-single-channel-raster.png" class="mx-auto mt-0 w-[80%]"/>
+
+<img src="/meastim-spike-latency.png" class="mx-auto mt-0 w-[80%]"/>
+
+
 
 
 
 ---
+layout: side-title
+color: green
+---
+:: title:: 
 
 # Summary and Acknowledgments
 
+- Network analysis is a powerful tool for understanding the function of the nervous system
+- MEA-NAP provides a streamlined toolbox for extracting activity, inferring network connectivity, and performing network analysis 
+- We are planning to expand our toolbox beyond microelectrode array data
 
+:: content :: 
+
+
+<img src="/sandlab-members.png" class="mx-auto mt-0 w-[80%]"/>
+
+<img src="/meanap-paper-coauthors.png" class="mx-auto mt-10 w-[100%]"/>
 
