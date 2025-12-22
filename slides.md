@@ -125,10 +125,10 @@ C(aenorhabditis) elegans
   >
     <img
       src="/c-elegans-neural-network-figure-1-right.png"
-      class="mx-auto mt-10 w-[100%]"
+      class="mx-auto mt-10 w-[100%]" v-click="2"
     />
 
-  <div class="text-sm text-center mt-4">
+  <div class="text-sm text-center mt-4" v-click="2">
     Yan & Vertes et al., 2017, <i>Nature</i>
   </div>
 </div>
@@ -143,7 +143,7 @@ C(aenorhabditis) elegans
       class="mx-auto mt-10 w-[100%]"
     />
 
-  <div class="text-sm text-center mt-4">
+  <div class="text-sm text-center mt-4" v-click="3">
     Yan & Vertes et al., 2017, <i>Nature</i>
   </div>
 </div>
@@ -168,7 +168,7 @@ color: sky-light
   <!-- PHASE 1: nodes & edges -->
   <div
     class="absolute inset-0"
-    v-click="1"
+    v-click="2"
     v-click-hide="4"
   >
 
