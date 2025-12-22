@@ -67,15 +67,19 @@ color: sky-light
 
 # The nervous system as a network
 
+<div v-click="2">
+
 If we understand every part of this network and how are they connected, do we understand the nervous system?
 
+</div>
 
 :: content ::
 
+<div v-click="1">
 
 <img src="/nervous-system-diagram.png" class="mx-auto mt-0 w-[80%]" />
 
-
+</div>
 
 ---
 layout: side-title
@@ -88,8 +92,18 @@ color: sky-light
 
 C(aenorhabditis) elegans
 
+<div v-click="2">
+
  - By applying control theory principles to the network, predicted that 12 classes of neurons are necessary to drive movement
+
+</div>
+
+<div v-click="3">
+
  - This led to the discovery of a new neuron type responsible for movement
+
+</div>
+
 
 :: content ::
 
@@ -99,6 +113,7 @@ C(aenorhabditis) elegans
   <img
     src="/c-elegans.jpg"
     class="mx-auto mt-10 w-[100%] absolute inset-0"
+    v-click="1"
     v-click-hide="2"
   />
 
@@ -278,6 +293,18 @@ color: sky-light
 
 # Studying brains beyond worms 
 
+<div v-click="1">
+
+- Microelectrode array (MEA) : allow study of neuronal cell cultures, including human disease models
+
+</div>
+
+<div v-click="2">
+
+- Organoids: allow for studying organised cell activity, organoids can be made from human-derived stem cells
+
+</div>
+
 :: content ::
 
 <div class="relative w-full h-full min-h-[520px]">
@@ -303,26 +330,13 @@ color: sky-light
   <!-- Slide 3 -->
   <div class="absolute inset-0 flex flex-col items-center justify-center"
        v-click="3">
-    <img src="/alico-paper-network.png" class="w-[80%] max-h-[480px] object-contain" />
+    <img src="/alico-paper-network.png" class="w-[100%] max-h-[480px] object-contain" />
     <div class="mt-3 text-sm opacity-80">
       Giandomenico, Mierau, … Sit et al. 2019 <i>Nature Neuroscience</i>
     </div>
   </div>
 
 </div>
-
-
----
-layout: side-title
-color: sky-light
----
-
-:: title ::
-
-# What can we do with all this data? 
-
-:: content :: 
-
 
 
 
@@ -359,7 +373,7 @@ It is divided into 5 main steps
 
 :: content :: 
 
-<div class="relative mx-auto mt--5 w-full h-[60vh] overflow-hidden">
+<div class="relative mx-auto mt--5 w-full h-[60vh] overflow-hidden" v-click="1">
   <img
     src="/mea-nap-overview.png"
     class="absolute top-0 left-0 w-full transition-transform duration-700 ease-in-out"
@@ -404,17 +418,22 @@ color: orange
 
 # How do I use MEA-NAP?
 
+<v-clicks>
+
 1. Specify input data location 
 2. Specify spreadsheet containing list of files
 3. Set parameters 
 4. Click run!
 
+</v-clicks>
 
 :: content :: 
 
+<div v-click="1">
 
-<img src="/mea-nap-gui-ubuntu.png" class="mx-auto mt-10 w-[100%]"/>
+<img src="/mea-nap-gui-mac.png" class="mx-auto mt-10 w-[100%]"/>
 
+</div>
 
 ---
 layout: side-title
@@ -432,7 +451,7 @@ color: orange
   [&_ul]:pl-15
   [&_ul>li]:ml-0
   [&_ul>li]:pl-0
-">
+" v-click="1">
 
 - Threshold-based methods
 - Template-based methods
@@ -440,7 +459,11 @@ color: orange
 
 </div>
 
+<div v-click="2">
+
 Further post-hoc processing
+
+</div>
 
 <div class="
   !text-left
@@ -449,7 +472,7 @@ Further post-hoc processing
   [&_ul]:pl-15
   [&_ul>li]:ml-0
   [&_ul>li]:pl-0
-">
+" v-click="2">
 
 
 - artifact removal
@@ -462,12 +485,35 @@ Further post-hoc processing
 :: content :: 
 
 
-<img src="/mea-nap-paper-spike-detection.png" class="mx-auto mt-30 w-[100%]"/>
+<div class="relative w-full h-full min-h-[520px]">
 
-<img src="/mea-nap-gui-advanced-spike-detection.png" class="mx-auto mt-5 w-[100%]"/>
+  <!-- Slide 1 -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center"
+       v-click="1" v-click-hide="2">
 
-TODO: include waveform 
-TODO: include GUI parts
+  <img src="/mea-nap-paper-spike-detection.png" class="mx-auto mt-0 w-[100%]"/>
+
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center"
+       v-click="2" v-click-hide="3">
+
+  <img src="/Waveforms.png" class="mx-auto mt-0 w-[70%]"/>
+
+  </div>
+
+  <!-- Slide 3 -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center"
+       v-click="3">
+
+  <img src="/mea-nap-gui-advanced-spike-detection-mac.png" class="mx-auto mt-0 w-[100%]"/>
+
+  </div>
+
+</div>
+
+
 
 
 
@@ -482,8 +528,33 @@ color: orange
 
 :: content :: 
 
-<img src="/meanap-paper-neuronal-activity.png" class="mx-auto mt-10 w-[100%]"/>
+<div class="relative w-full h-[60vh] mx-auto mt-20">
 
+  <!-- 33% -->
+  <div
+    class="absolute inset-x-0 top-0 overflow-hidden"
+    style="height: 17%;"
+    v-click="1"
+  >
+    <img
+      src="/meanap-paper-neuronal-activity.png"
+      class="w-full h-auto"
+    />
+  </div>
+
+  <!-- 100% -->
+  <div
+    class="absolute inset-x-0 top-0 overflow-hidden"
+    style="height: 100%;"
+    v-click="2"
+  >
+    <img
+      src="/meanap-paper-neuronal-activity.png"
+      class="w-full h-auto"
+    />
+  </div>
+
+</div>
 
 
 ---
@@ -495,18 +566,49 @@ color: orange
 
 # Step 3: Inferring the network
 
+<div v-click="1">
+
 - A basic approach will be to take the Pearson's correlation 
+
+</div>
+
+<div v-click="2">
+
 - Here instead we applied a more robust approach called the Spike-time tiling coefficient
 (Cutts and Eglen 2014, Journal of Neuroscience)
+
+</div>
+
+<div v-click="4">
+
 - We further test the calculated correlations against a null distribution to make sure the connections are not purely due to chance
+
+</div> 
 
 :: content :: 
 
-<img src="/sttc-illustration.png" class="mx-auto mt-0 w-[50%]"/>
 
+<div class="h-full flex items-center justify-center">
+
+  <div v-click="3">
+
+  <img src="/sttc-illustration.png" class="mx-auto mt-0 w-[80%]"/>
+
+  </div>
+
+  <div v-click="4">
+
+  <img src="/sttc-cartoon.png" class="mx-auto mt-0 w-[100%]"/>
+
+  </div>
+
+</div>
+
+<div v-click="5">
 
 <img src="/meanap-raster-to-network.png" class="mx-auto mt-0 w-[100%]"/>
 
+</div>
 
 ---
 layout: side-title
@@ -517,15 +619,62 @@ color: orange
 
 # Step 4: Network analysis
 
+<div v-click="1">
+
+- Node level metrics : mean edge weight, node degree ..
+
+</div>
+
+<div v-click="2">
+
+- Network level metrics: density, modules, participation coefficient
+
+</div>
+
+<div v-click="5">
+
+- Dimensionality metrics: effective rank, non-negative matrix factorisation
+
+</div>
+
 :: content :: 
 
 
-<img src="/meanap-paper-network-analysis.png" class="mx-auto mt-10 w-[100%]"/>
+<div class="relative w-full h-[60vh] mx-auto mt-20">
+
+  <!-- 33% -->
+  <div
+    class="absolute inset-x-0 top-0 overflow-hidden"
+    style="height: 19%;"
+    v-click="3"
+  >
+    <img
+      src="/meanap-paper-network-analysis.png"
+      class="w-full h-auto"
+    />
+  </div>
+
+  <!-- 100% -->
+  <div
+    class="absolute inset-x-0 top-0 overflow-hidden"
+    style="height: 100%;"
+    v-click="4"
+  >
+    <img
+      src="/meanap-paper-network-analysis.png"
+      class="w-full h-auto"
+    />
+  </div>
+
+</div>
+
+
 
 
 ---
 layout: side-title
 color: orange
+titlewidth: is-3
 ---
 
 :: title :: 
@@ -535,6 +684,7 @@ color: orange
 :: content :: 
 
 
+<img src="/sig-table-bw.png" class="mx-auto mt-30 ml-[-20] w-[120%] max-w-none"/>
 
 
 ---
@@ -555,17 +705,28 @@ color: green
 
 # Calcium activity pipeline (CAT-NAP)
 
-<img src="/suite2p-logo.png" class="mx-auto mt-5 w-[10%]"/>
 
-- Compatible with suite2p
+<v-clicks>
+
+- Compatible with suite2p <img src="/suite2p-logo.png" class="mx-auto mt-5 w-[10%]"/>
+
 - Allow for integration of cell type information 
+
+</v-clicks>
 
 :: content :: 
 
+<div v-click="1">
+
 <img src="/neuronsfiring_560.gif" class="mx-auto mt-0 w-[60%]"/>
 
+</div>
+
+<div v-click="3">
 
 <img src="/meanap-celltype-local-efficiency.png" class="mx-auto mt-0 w-[80%]"/>
+
+</div>
 
 
 
@@ -583,30 +744,69 @@ color: green
 
 :: content :: 
 
-<img src="/meastim-single-channel-raster.png" class="mx-auto mt-0 w-[80%]"/>
 
-<img src="/meastim-spike-latency.png" class="mx-auto mt-0 w-[80%]"/>
+<div class="relative w-full h-full min-h-[520px]">
 
+  <!-- Slide 1 -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center"
+       v-click="1" v-click-hide="2">
+
+  <img src="/meastim-single-channel-raster.png" class="mx-auto mt-0 w-[80%]"/>
+
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center"
+       v-click="2" >
+
+  <img src="/meastim-spike-latency.png" class="mx-auto mt-0 w-[80%]"/>
+
+  </div>
+
+</div>
 
 
 
 
 ---
 layout: side-title
-color: green
+color: yellow
 ---
 :: title:: 
 
 # Summary and Acknowledgments
 
+<v-clicks>
+
 - Network analysis is a powerful tool for understanding the function of the nervous system
 - MEA-NAP provides a streamlined toolbox for extracting activity, inferring network connectivity, and performing network analysis 
 - We are planning to expand our toolbox beyond microelectrode array data
 
+</v-clicks> 
+
 :: content :: 
 
+<div class="relative w-full h-full min-h-[520px]">
 
-<img src="/sandlab-members.png" class="mx-auto mt-0 w-[80%]"/>
+  <!-- Slide 1 -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center"
+       v-click="4" v-click-hide="5">
 
-<img src="/meanap-paper-coauthors.png" class="mx-auto mt-10 w-[100%]"/>
+  <img src="/meanap-paper-coauthors.png" class="mx-auto mt-0 w-[100%]"/>
+
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="absolute inset-0 flex flex-col items-center justify-center"
+       v-click="5">
+
+  <img src="/sandlab-members.png" class="mx-auto mt-0 w-[80%]"/>
+
+  </div>
+
+
+
+
+</div>
+
 
