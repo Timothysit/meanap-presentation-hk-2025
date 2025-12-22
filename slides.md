@@ -165,17 +165,17 @@ color: sky-light
 <!-- ========================= -->
 <div class="relative mt-6 h-[320px]">
 
-  <!-- PHASE 1: nodes & edges -->
-  <div
-    class="absolute inset-0"
-    v-click="2"
-    v-click-hide="4"
-  >
+<!-- PHASE 1: nodes & edges -->
+<div
+  class="absolute inset-0"
+  v-click="2"
+  v-click-hide="4"
+>
 
 1. Nodes as neurons  
 2. Edges as connections  
 
-  </div>
+</div>
 
 <!-- PHASE 2: node-level metrics -->
 <div
@@ -184,10 +184,14 @@ color: sky-light
   v-click-hide="6"
 >
 
+<div v-click="4">
+
 **Node-level metrics**
 
 - **Node degree** – how many edges are connected to this node?
 - **Betweenness centrality** – how often does a node lie on the shortest path between two nodes?
+
+</div>
 
 </div>
 
@@ -262,7 +266,7 @@ color: sky-light
     v-click="4"
     v-click-hide="6"
   >
-    <div class="flex items-center justify-center gap-8 w-full px-6">
+    <div class="flex items-center justify-center gap-8 w-full px-6" v-click="4">
       <img src="/ND.png" class="w-[48%] max-h-[480px] object-contain" />
       <img src="/BC.png" class="w-[48%] max-h-[480px] object-contain" />
     </div>
@@ -273,7 +277,7 @@ color: sky-light
     class="absolute inset-0 flex items-center justify-center"
     v-click="6"
   >
-    <div class="flex items-center justify-center gap-8 w-full px-6">
+    <div class="flex items-center justify-center gap-8 w-full px-6" v-click="6">
       <img src="/Dens.png" class="w-[48%] max-h-[480px] object-contain" />
       <img src="/nMod.png" class="w-[48%] max-h-[480px] object-contain" />
     </div>
@@ -321,8 +325,8 @@ color: sky-light
   <!-- Slide 2 -->
   <div class="absolute inset-0 flex flex-col items-center justify-center"
        v-click="2" v-click-hide="3">
-    <img src="/alico.png" class="w-[80%] max-h-[480px] object-contain" />
-    <div class="mt-3 text-sm opacity-80">
+    <img src="/alico.png" class="w-[80%] max-h-[480px] object-contain" v-click="2"/>
+    <div class="mt-3 text-sm opacity-80" v-click="2">
       Giandomenico, Mierau, … Sit et al. 2019 <i>Nature Neuroscience</i>
     </div>
   </div>
@@ -499,7 +503,7 @@ Further post-hoc processing
   <div class="absolute inset-0 flex flex-col items-center justify-center"
        v-click="2" v-click-hide="3">
 
-  <img src="/Waveforms.png" class="mx-auto mt-0 w-[70%]"/>
+  <img src="/Waveforms.png" class="mx-auto mt-0 w-[70%]" v-click="2"/>
 
   </div>
 
