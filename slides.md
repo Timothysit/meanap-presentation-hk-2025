@@ -305,7 +305,7 @@ color: sky-light
 
 <div v-click="2">
 
-- Organoids: allow for studying organised cell activity, organoids can be made from human-derived stem cells
+- Organoids: allow for studying neuronal activity potentially more similar to the brain, organoids can be made from human-derived stem cells
 
 </div>
 
@@ -317,7 +317,7 @@ color: sky-light
   <div class="absolute inset-0 flex flex-col items-center justify-center"
        v-click="1" v-click-hide="2">
     <img src="/mea-schroeter.png" class="w-[80%] max-h-[480px] object-contain" />
-    <div class="mt-3 text-sm opacity-80">
+    <div class="mt-3 text-sm opacity-80" v-click="1">
       Schroeter et al. 2015 <i>Journal of Neuroscience</i>
     </div>
   </div>
@@ -379,7 +379,7 @@ It is divided into 5 main steps
 
 <div class="relative mx-auto mt--5 w-full h-[60vh] overflow-hidden" v-click="1">
   <img
-    src="/mea-nap-overview.png"
+    src="/mea-nap-overview-v2.png"
     class="absolute top-0 left-0 w-full transition-transform duration-700 ease-in-out"
     :class="$slidev.nav.clicks >= 3 ? '-translate-y-[40%]' : 'translate-y-0'"
   />
@@ -496,6 +496,8 @@ Further post-hoc processing
        v-click="1" v-click-hide="2">
 
   <img src="/mea-nap-paper-spike-detection.png" class="mx-auto mt-0 w-[100%]"/>
+
+  Wavelet method from Nedadic and Burdick 2005 <i>. IEEE Transactions on Biomedical Engineering </i>
 
   </div>
 
@@ -650,7 +652,7 @@ color: orange
   <div
     class="absolute inset-x-0 top-0 overflow-hidden"
     style="height: 19%;"
-    v-click="3"
+    v-click="3" v-click-hide="5"
   >
     <img
       src="/meanap-paper-network-analysis.png"
@@ -662,7 +664,7 @@ color: orange
   <div
     class="absolute inset-x-0 top-0 overflow-hidden"
     style="height: 100%;"
-    v-click="4"
+    v-click="4" v-click-hide="5"
   >
     <img
       src="/meanap-paper-network-analysis.png"
@@ -670,7 +672,22 @@ color: orange
     />
   </div>
 
+  <div
+    class="absolute inset-x-0 top-0 overflow-hidden"
+    style="height: 100%;"
+    v-click="5"
+  >
+
+  <img
+    src="/mea-nap-network-features-table.png"
+    class="w-full h-auto"
+  />
+
+  </div>
+
 </div>
+
+
 
 
 
@@ -685,11 +702,41 @@ titlewidth: is-3
 
 # Stage 5: Statistical comparisons
 
+
+<v-clicks>
+
+ - t-tests, ANOVA
+ - Linear mixed effects models 
+ - Regression and classification
+
+</v-clicks>
+
 :: content :: 
 
+<div class="relative w-full h-[60vh] mx-auto mt-20">
 
-<img src="/sig-table-bw.png" class="mx-auto mt-30 ml-[-20] w-[120%] max-w-none"/>
 
+  <div
+    class="absolute inset-x-0 top-0 overflow-hidden"
+    style="height: 100%;"
+    v-click="1" v-click-hide="2"
+  >
+  <img src="/sig-table-bw.png" class="mx-auto mt-10 ml-[-20] w-[120%] max-w-none"/>
+
+</div>
+
+<div
+    class="absolute inset-x-0 top-0 overflow-hidden"
+    style="height: 100%;"
+    v-click="2"
+  >
+  <img src="/alex-and-tim-paper.png" class="mx-auto mt-0 w-[80%] max-w-none"/>
+
+  Dunn, Sit et al 2025 <i>biorXiv </i> Mecp2 deficiency impairs microscale cortical network topology and dynamics in a Rett syndrome mouse model 
+
+</div>
+
+</div>
 
 ---
 layout: section 
